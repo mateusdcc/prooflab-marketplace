@@ -5,6 +5,11 @@
       "id": "tutorial",
       "repository": "mateusdcc/prooflab-book-tutorial",
       "ref": "0be6035f3d15857b3d6db58ba127568971dc714c"
+    },
+    {
+      "id": "real-analysis",
+      "repository": "mateusdcc/prooflab-book-real-analysis",
+      "ref": "79b8472ca95a216f23f734fbdfbe54838c75ade3"
     }
   ]
 }
