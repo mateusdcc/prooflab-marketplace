@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "books": [
+    {
+      "id": "tutorial",
+      "repository": "mateusdcc/prooflab-book-tutorial",
+      "ref": "0be6035f3d15857b3d6db58ba127568971dc714c"
+    }
+  ]
+}
